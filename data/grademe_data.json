@@ -1,0 +1,27 @@
+{
+    "APPLICATION DEVELOPMENT": [
+        {
+            "title": "Python Lab 1",
+            "score": 10.0,
+            "possible": 10.0
+        },
+        {
+            "title": "In-Class Assignment",
+            "score": 0.0,
+            "possible": 10.0
+        }
+    ],
+    "PROJECT MANAGEMENT": [
+        {
+            "title": "Quiz 1",
+            "score": 98.0,
+            "possible": 100.0
+        },
+        {
+            "title": "Exam 1",
+            "score": 92.0,
+            "possible": 100.0
+        }
+    ],
+    "BUSINESS STATISTICS": []
+}
